@@ -25,10 +25,10 @@
     "diff": "^7.0.0",
     "diff-match-patch-es": "^1.0.1",
     "drizzle-orm": "^0.38.0",
+    "gray-matter": "^4.0.3",
     "node-diff3": "^3.2.0",
     "notion-to-md": "^3.1.1",
     "p-queue": "^8.0.1",
-    "gray-matter": "^4.0.3",
     "yaml": "^2.7.0",
     "zod": "^3.24.0"
   },
@@ -37,6 +37,6 @@
     "@types/diff": "^6.0.0",
     "@types/node": "^22.10.0",
     "typescript": "^5.7.0",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.12"
   }
 }
